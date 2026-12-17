@@ -1,46 +1,46 @@
 <p align="center">
-  <img src="https://www.svgrepo.com/show/368858/nextjs.svg" width="200">
+  <img src="https://cdn.simpleicons.org/nextdotjs/8B5CF6" width="96" alt="Next.js Template">
 </p>
 
-<h3 align="center">Next Template</h3>
+<h1 align="center">Next.js Template</h1>
 
-<div align="center">
+<p align="center">
 
-[![Status](https://img.shields.io/badge/status-active-success.svg)](https://github.com/antonioclp/nextjs-template) 
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/antonioclp/nextjs-template)](https://github.com/antonioclp/nextjs-template)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
+![linguagem](https://img.shields.io/badge/linguagem-TypeScript-3178C6?logo=typescript&logoColor=white)
+![stack](https://img.shields.io/badge/stack-Next.js-000000?logo=nextdotjs&logoColor=white)
+![stack](https://img.shields.io/badge/stack-React-087EA4?logo=react&logoColor=white)
+![status](https://img.shields.io/badge/status-template-0969DA)
 
-</div>
+</p>
 
-> [!NOTE]\
-> Template for development of front-end projects.
+> Template para projetos front-end com Next.js, TypeScript, ESLint e json-server.
 
-| *Dependencies* | *Version*
+## Tecnologias
+
+| Camada | Tecnologias |
 | --- | --- |
-| **next** | **14.2.1** |
-| **node** | **20.0 or higher** |
-| **json-server** | **0.17.4** |
-| **dotenv** | **16.4.5** |
+| Front-end | Next.js 14, React 18, TypeScript |
+| Mock de API | json-server |
+| Qualidade | ESLint (@rocketseat/eslint-config) |
 
-### Usage
+## Requisitos
+
+- Node.js 20 ou superior
+- npm
+
+## Como executar
 
 ```bash
-git clone git@github.com:antonioclp/nextjs-template.git
-
+git clone https://github.com/antonioclp/nextjs-template.git
 cd nextjs-template
-
-npm install && npm run dev
+npm install
+npm run dev
 ```
 
----
+A aplicação abre em `http://localhost:3000`.
 
-### Eslint
+## Autoria
 
-```json
-{
-  "extends": [
-    "@rocketseat/eslint-config/next", 
-    "next/core-web-vitals"
-  ]
-}
-```
+Desenvolvido por **Antonio Santana**.
+
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
